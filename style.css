@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6fff2;
+    color: #1d1d1d;
+}
+
+/* NAVBAR */
+
+header{
+    background: #0b3d2e;
+    padding: 20px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color: #f7ffb8;
+    font-size: 28px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #d9ff66;
+}
+
+/* HOME */
+
+.home{
+    height: 100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)),
+
+    url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.overlay{
+    color: white;
+    width: 70%;
+}
+
+.overlay h1{
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.overlay p{
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+/* SECTION */
+
+.section{
+    padding: 100px 90px;
+}
+
+.title{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 50px;
+    color: #0b3d2e;
+}
+
+/* CARD */
+
+.card{
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    margin-bottom: 20px;
+    color: #0b3d2e;
+}
+
+.card p{
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.quote{
+    font-style: italic;
+    color: #2e8b57;
+    font-weight: bold;
+}
+
+/* EXPERIENCE */
+
+.experience-container{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.experience-text{
+    flex: 1;
+    background: #dff5d8;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.experience-text h2{
+    margin-bottom: 20px;
+    color: #0b3d2e;
+}
+
+.experience-text p{
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.experience-image{
+    flex: 1;
+}
+
+.experience-image img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* ROLE */
+
+.roles{
+    display: flex;
+    gap: 25px;
+}
+
+.box{
+    flex: 1;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.box h3{
+    margin-bottom: 20px;
+    color: #0b3d2e;
+}
+
+.box p{
+    line-height: 1.7;
+}
+
+.bottom-banner{
+    background: linear-gradient(to right, #0b3d2e, #2e8b57);
+    color: white;
+    margin-top: 50px;
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.bottom-banner h2{
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer{
+    background: #0b3d2e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px){
+
+    .experience-container{
+        flex-direction: column;
+    }
+
+    .roles{
+        flex-direction: column;
+    }
+
+    .overlay h1{
+        font-size: 45px;
+    }
+
+    .section{
+        padding: 70px 30px;
+    }
+
+}.profile-image{
+    width: 250px;
+    border-radius: 20px;
+    display: block;
+    margin: auto;
+}
+.gallery-section{
+    padding: 80px;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    transition: 0.3s;
+}
+
+.gallery img:hover{
+    transform: scale(1.03);
+}
